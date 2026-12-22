@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="tr">
@@ -434,3 +435,441 @@
 
 </body>
 </html>
+=======
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+
+  <meta
+    name="description"
+    content="İstanbul Beylikdüzü'nde kentsel ısı adası etkisinin uzaktan algılama ve saha ölçümleriyle incelenmesi."
+  >
+
+  <title>Kentsel Isı Adası | Beylikdüzü</title>
+
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+
+  <div id="app-shell">
+
+    <!-- SOL MENÜ -->
+    <aside class="sidebar">
+
+      <!-- BAŞLIK -->
+      <div class="sidebar-top">
+
+        <div class="app-title-holder">
+          <h1 class="app-title">Kentsel Isı Adası</h1>
+        </div>
+
+        <p id="app-description">
+          Beylikdüzü Araştırması
+        </p>
+
+      </div>
+
+      <!-- KONTROLLER -->
+      <div class="sidebar-middle">
+
+        <!-- LST -->
+        <section class="control-section lst-filter">
+
+          <h3>Uydu LST Katmanı</h3>
+
+          <label for="lst-date">
+            Görüntü tarihi
+          </label>
+
+          <input
+            id="lst-date"
+            type="date"
+            value="2025-08-01"
+            max="2026-10-26"
+          >
+
+          <label for="lst-period">
+            Ölçüm zamanı
+          </label>
+
+          <select id="lst-period">
+            <option value="Day">Gündüz</option>
+            <option value="Night">Gece</option>
+          </select>
+
+          <label for="lst-opacity">
+            Katman opaklığı
+            <span id="lst-opacity-value">%80</span>
+          </label>
+
+          <input
+            id="lst-opacity"
+            type="range"
+            min="10"
+            max="100"
+            value="80"
+          >
+
+          <label class="control-toggle lst-toggle">
+            <input id="lst-enabled" type="checkbox">
+            <span>LST katmanını göster</span>
+          </label>
+
+          <p id="lst-status" role="status" aria-live="polite">
+            Katman kapalı
+          </p>
+
+        </section>
+
+        <!-- NDVI -->
+        <section class="control-section">
+
+          <h3>Bitki Örtüsü (NDVI)</h3>
+
+          <label class="control-toggle">
+            <input id="ndvi-enabled" type="checkbox">
+            <span>NDVI katmanını göster</span>
+          </label>
+
+          <p id="ndvi-status" role="status" aria-live="polite">
+            NDVI katmanı kapalı
+          </p>
+
+          <div class="mini-legend ndvi-legend">
+
+            <span class="legend-title">
+              NDVI Skalası
+            </span>
+
+            <div class="ndvi-legend-bar"></div>
+
+            <div class="legend-labels">
+              <span>-1</span>
+              <span>0</span>
+              <span>+1</span>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- SAHA ÖLÇÜMLERİ -->
+        <section class="control-section">
+
+          <h3>Saha Ölçümleri</h3>
+
+          <label class="control-toggle">
+            <input
+              id="field-markers-enabled"
+              type="checkbox"
+              checked
+            >
+            <span>Ölçüm noktalarını göster</span>
+          </label>
+
+          <p id="field-status" role="status">
+            Saha noktaları görüntüleniyor
+          </p>
+
+          <div class="field-legend">
+
+            <div>
+              <span class="field-dot green"></span>
+              <span>Yeşil alan</span>
+            </div>
+
+            <div>
+              <span class="field-dot concrete"></span>
+              <span>Beton alan</span>
+            </div>
+
+            <div>
+              <span class="field-dot asphalt"></span>
+              <span>Asfalt alan</span>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- LST LEJANTI -->
+        <section class="mini-legend">
+
+          <span class="legend-title">
+            Sıcaklık Skalası (°C)
+          </span>
+
+          <div class="legend-bar"></div>
+
+          <div class="legend-labels">
+            <span>20°</span>
+            <span>30°</span>
+            <span>40°+</span>
+          </div>
+
+        </section>
+
+      </div>
+
+      <!-- PROJE BİLGİLERİ -->
+      <div class="site-information">
+
+        <!-- PROJE HAKKINDA -->
+        <details class="info-item">
+
+          <summary>
+            <i data-lucide="info"></i>
+            Proje Hakkında
+          </summary>
+
+          <div class="info-content">
+
+            <h4>
+              İstanbul Beylikdüzü'nde Kentsel Isı Adası Etkisinin
+              Uzaktan Algılama Yöntemleriyle İncelenmesi
+            </h4>
+
+            <p>
+              Bu çalışma, İstanbul'un Beylikdüzü ilçesindeki
+              farklı yüzey türlerinin sıcaklık özelliklerini
+              uzaktan algılama ve saha ölçümleri aracılığıyla
+              incelemeyi amaçlamaktadır.
+            </p>
+
+            <p>
+              Araştırmada asfalt, beton ve yeşil alanlar
+              karşılaştırılarak kentsel yüzey özellikleri ile
+              sıcaklık dağılımı arasındaki ilişkiler
+              değerlendirilmektedir.
+            </p>
+
+            <p class="info-note">
+              Bu internet sitesi bağımsız bir öğrenci araştırma
+              projesidir. TÜBİTAK'ın resmî internet sitesi değildir.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- VERİ VE YÖNTEM -->
+        <details class="info-item">
+
+          <summary>
+            <i data-lucide="microscope"></i>
+            Veri ve Yöntem
+          </summary>
+
+          <div class="info-content">
+
+            <h4>Uydu Verileri</h4>
+
+            <ul>
+              <li>
+                MODIS Terra MOD11A1 — Yüzey sıcaklığı (LST)
+              </li>
+              <li>
+                MODIS Terra MOD13A2 — Bitki örtüsü indeksi (NDVI)
+              </li>
+            </ul>
+
+            <h4>Saha Çalışması</h4>
+
+            <p>
+              27–29 Kasım 2026 tarihlerinde farklı yüzey
+              türlerinde yüzey sıcaklığı, hava sıcaklığı
+              ve bağıl nem ölçümleri gerçekleştirilmiştir.
+            </p>
+
+            <h4>Analiz</h4>
+
+            <p>
+              Uydu verileri ve saha ölçümleri karşılaştırılarak
+              yüzey türleri arasındaki sıcaklık farklılıkları
+              ve NDVI ile LST arasındaki ilişkiler
+              incelenmektedir.
+            </p>
+
+            <p class="info-note">
+              Uydu verilerinin mekânsal çözünürlüğü ve saha
+              ölçümlerinin zamanlaması, sonuçların
+              değerlendirilmesinde dikkate alınmalıdır.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- KAYNAKLAR -->
+        <details class="info-item">
+
+          <summary>
+            <i data-lucide="database"></i>
+            Veri Kaynakları ve Atıflar
+          </summary>
+
+          <div class="info-content">
+
+            <h4>NASA / MODIS</h4>
+
+            <p>
+              Yüzey sıcaklığı ve bitki örtüsü verileri NASA'nın
+              MODIS Terra ürünlerinden elde edilmektedir.
+            </p>
+
+            <a
+              href="https://www.earthdata.nasa.gov/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              NASA Earthdata
+            </a>
+
+            <h4>NASA GIBS</h4>
+
+            <p>
+              Uydu katmanlarının harita üzerinde görüntülenmesinde
+              NASA Global Imagery Browse Services altyapısı
+              kullanılmaktadır.
+            </p>
+
+            <a
+              href="https://www.earthdata.nasa.gov/data/tools/gibs"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              NASA GIBS
+            </a>
+
+            <h4>OpenStreetMap</h4>
+
+            <p>
+              Harita altlığı OpenStreetMap verilerini kullanmaktadır.
+            </p>
+
+            <a
+              href="https://www.openstreetmap.org/copyright"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              OpenStreetMap — Telif Hakkı ve Lisans
+            </a>
+
+            <h4>Leaflet</h4>
+
+            <p>
+              Etkileşimli harita altyapısı Leaflet JavaScript
+              kütüphanesi kullanılarak oluşturulmuştur.
+            </p>
+
+            <a
+              href="https://leafletjs.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Leaflet
+            </a>
+
+          </div>
+
+        </details>
+
+        <!-- GİZLİLİK -->
+        <details class="info-item">
+
+          <summary>
+            <i data-lucide="shield-check"></i>
+            Gizlilik ve Kullanım
+          </summary>
+
+          <div class="info-content">
+
+            <h4>Gizlilik</h4>
+
+            <p>
+              Bu proje kapsamında ziyaretçilerden doğrudan
+              üyelik, ad, telefon numarası veya e-posta bilgisi
+              talep edilmemektedir.
+            </p>
+
+            <p>
+              Bununla birlikte, harita ve diğer dış kaynakların
+              yüklenmesi sırasında ilgili hizmet sağlayıcılar
+              teknik bağlantı verilerini işleyebilir. Barındırma
+              hizmeti sağlayıcısının sunucu kayıtları tutması
+              da mümkündür.
+            </p>
+
+            <h4>Verilerin Kullanımı</h4>
+
+            <p>
+              Sitede sunulan araştırma sonuçları bilimsel ve
+              bilgilendirme amaçlıdır. Uydu verileri, saha
+              ölçümleri ve görselleştirmeler farklı çözünürlük
+              ve belirsizlikler içerebilir.
+            </p>
+
+            <p>
+              Bu çalışma, TÜBİTAK tarafından resmî olarak
+              hazırlanmış, onaylanmış veya desteklenmiş bir
+              internet sitesi olduğu anlamına gelmez.
+            </p>
+
+            <p class="info-note">
+              Veri kaynaklarının kendi lisans ve kullanım
+              koşulları ayrıca geçerlidir.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- TELİF -->
+        <div class="site-copyright">
+
+          <span>© 2026 Kentsel Isı Adası</span>
+
+          <span>Bilimsel araştırma projesi</span>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+    <!-- ANA HARİTA -->
+    <main class="main-content">
+
+      <div class="content">
+
+        <div
+          id="map"
+          role="region"
+          aria-label="Beylikdüzü interaktif sıcaklık ve NDVI haritası"
+        ></div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- LUCIDE ICONS -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    lucide.createIcons();
+  </script>
+
+  <!-- MAIN JAVASCRIPT -->
+  <script type="module" src="/main.js"></script>
+
+</body>
+</html>
+>>>>>>> b90898d86a5f9deb8e47fc8865ad43679f11f73e
